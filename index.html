@@ -119,6 +119,8 @@ Click any office marker to zoom in and view details.
 <div class="office-column">
 <h2>Southern California Locations</h2>
 <div id="us-offices"></div>
+<h2 style="margin-top:40px">Florida Locations</h2>
+<div id="florida-offices"></div>
 </div>
 <div class="office-column">
 <h2>International Locations</h2>
@@ -199,6 +201,14 @@ lng:106.6538,
 address:"TTC Tower, 253 Hoang Van Thu St, Tan Son Hoa Ward, Ho Chi Minh City, Vietnam",
 phone:"",
 street:"https://www.google.com/maps/search/?api=1&query=TTC+Tower+253+Hoang+Van+Thu+Ho+Chi+Minh+City+Vietnam"
+},
+{
+name:"Miami Office",
+lat:25.7737,
+lng:-80.1405,
+address:"500 Alton Rd, Miami Beach, FL 33139",
+phone:"",
+street:"https://www.google.com/maps/search/?api=1&query=500+Alton+Rd+Miami+Beach+FL+33139"
 }
 ];
 const icon = L.circleMarker([0,0],{
@@ -293,8 +303,12 @@ offices.slice(0,4),
 "us-offices"
 );
 buildCards(
-offices.slice(4),
+offices.slice(4,8),
 "international-offices"
+);
+buildCards(
+offices.slice(8),
+"florida-offices"
 );
 </script>
 </body>
